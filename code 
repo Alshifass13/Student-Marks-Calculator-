@@ -1,17 +1,20 @@
-x = int(input("Enter marks for  Mathematics : "))
-y = int(input("Enter marks for  Python : "))
-z = int(input("Enter marks for  Chemistry : "))
+# Student Marks Calculator
 
-total = x + y + z
-avg = total / 3
+maths = float(input("Enter Mathematics marks: "))
+python = float(input("Enter Python marks: "))
+chemistry = float(input("Enter Chemistry marks: "))
 
-if avg >= 80:
+total = maths + python + chemistry
+average = total / 3
+
+if average >= 80:
     grade = "A"
-elif avg >= 60:
+elif average >= 60:
     grade = "B"
 else:
     grade = "C"
 
-print("Total Marks:", total)
-print("Average Marks:", avg)
-print("Grade:", grade)
+print("\n--- Result ---")
+print("Total Marks  :", total)
+print("Average Marks:", round(average, 2))
+print("Grade        :", grade)
